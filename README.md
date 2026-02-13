@@ -8,3 +8,14 @@
 * Имеет кнопки:
   * основного меню: "FAQ", "PROFILE", "LAST MSG",  "О нас"
   * меню профиля: "НАЗАД"
+
+
+## Возможность запуска через docker
+Создать образ 
+```sh
+sudo docker compose build --progress=plain --no-cache
+```
+Запустить контейнер
+```sh
+sudo docker compose up -d
+```
